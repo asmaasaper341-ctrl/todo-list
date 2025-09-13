@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="/css/style.css">
+    <title>Take-it-task App</title>
+</head>
+<body>
+    <div id="container">
+        <header id="hd">
+            <img src="/images/image3.jpg" alt="App Logo">
+            <h1 id="head">Rename your 'To-Do' list to your 'Opportunities' list.
+</h1>
+        </header>
+        <main id="mn">
+        <section id="mn__section01"class="mn__section">
+                <h2>Welcome to park my tasks</h2>
+                <p>"One of the secrets of getting more done is to make a TO-DO List every day, keep it visible."
+"</p>
+                 <form id="task_form">
+                  <label for="task">Task:</label>
+                  <input type="text" name="task" id="task" placeholder="Enter your task here">
+                  <label for="due-date">Due Date:</label>
+                  <input type="date" name="due-date" id="due_date">
+                  <input type="submit" value="Submit" id="add_task">
+                </form>
+        </section>      
+
+        <section id="mn__section02" class="mn__section">
+                <h2>Your Tasks</h2>
+                <div id="filter_controls">
+                    <button id="all_tasks">All Tasks</button>
+                    <button id="completed_tasks">Completed Tasks</button>
+                    <button id="pending_tasks">Pending Tasks</button>
+                </div>
+                <ul id="task__list">
+                  
+                </ul>
+                              
+        </section>
+        </main>
+        <footer id="ft">
+            <p>All Rights Reserved &copy; 2025</p>
+        </footer>
+        </div>
+   <script src="/js/index.js"></script> 
+</body>
+</html>
